@@ -1,0 +1,31 @@
+name: Template filled
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  placeholders:
+    name: No placeholders left
+    # The template itself keeps its placeholders on purpose.
+    if: github.repository != 'patine-initiative/template'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Look for placeholders and template comments
+        run: |
+          status=0
+          grep -nE '\{\{|<!--' README.md AGENTS.md || status=$?
+          case "$status" in
+            0) echo "::error::Fill in or remove the lines listed above."; exit 1 ;;
+            1) echo "Nothing left to fill in." ;;
+            *) echo "::error::README.md or AGENTS.md could not be read."; exit 1 ;;
+          esac
