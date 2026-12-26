@@ -3,6 +3,10 @@
 A clean-room, memory-safe reimplementation of [{{original}}]({{original-url}}), {{what the original does, in one sentence}}.
 
 <!--
+In an original project, which reimplements nothing: open with "A memory-safe {{what it does}}.", say under "Why" what the available options are missing, delete "Compatibility", and under "Credits" keep only that it is a project of the Patine Initiative, plus the paragraph about AI if it applies.
+-->
+
+<!--
 Setting up a repository created from this template:
 
 1. Protect the main branch, with the GitHub CLI, from inside the clone:
