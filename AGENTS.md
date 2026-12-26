@@ -1,6 +1,8 @@
 # Patine Initiative
 
-Clean-room, memory-safe reimplementations of system software, free of attribution requirements. In this file, "the original" is the software being reimplemented.
+System software that is open, free, memory-safe and independent: clean-room reimplementations of existing software, and original projects. In this file, "the original" is the software being reimplemented.
+
+**Original projects** reimplement nothing, so the rules about the original don't apply to them: "Clean room", "Compatibility" and the credit to its authors. Everything else does. They exist only where nothing available is open, free, memory-safe and independent at once, and the README says what is missing.
 
 General conventions (code, commits, names, tests, pull requests) are in [felipe-coletti/conventions](https://github.com/felipe-coletti/conventions). Read its `AGENTS.md` first. This file covers only what is specific to Patine; where the two disagree, this one wins.
 
@@ -33,7 +35,8 @@ General conventions (code, commits, names, tests, pull requests) are in [felipe-
 
 - The original's observable behavior is the specification: output, exit codes, error cases and, for a library, the ABI.
 - Verify it by running both on the same input and comparing the results. The original is fetched at a pinned version when the tests run, and stays out of the repository.
-- The original's own tests may be run the same way, as a black box. They are never copied or adapted.
+- Fetch it as a prebuilt binary, without its source or headers, and never disassemble or decompile it. If there is no usable binary, build it only in CI, with logs and artifacts that expose none of its source.
+- The original's own tests may be run as a black box, only in CI, reporting nothing but which ones pass or fail. They are never read while implementing, copied or adapted.
 - Memory corruption, crashes and undefined behavior in the original are not reproduced.
 - Every deliberate difference and unsupported feature is documented in the README and, where possible, covered by a test.
 
@@ -56,8 +59,8 @@ General conventions (code, commits, names, tests, pull requests) are in [felipe-
 
 ## This project
 
-- **Original:** name, link and the version compared against
-- **Scope:** what is reimplemented, and what is left out on purpose
+- **Original:** name, link and the version compared against, or "none" for an original project
+- **Scope:** what is implemented, and what is left out on purpose
 - **Commands:** how to build, format, lint, test and compare with the original
 
 -->

@@ -3,6 +3,10 @@
 A clean-room, memory-safe reimplementation of [{{original}}]({{original-url}}), {{what the original does, in one sentence}}.
 
 <!--
+In an original project, which reimplements nothing: open with "A memory-safe {{what it does}}.", say under "Why" what the available options are missing, delete "Compatibility", and under "Credits" keep only that it is a project of the Patine Initiative, plus the paragraph about AI if it applies.
+-->
+
+<!--
 Setting up a repository created from this template:
 
 1. Protect the main branch, with the GitHub CLI, from inside the clone:
@@ -57,7 +61,7 @@ It is an independent project of the [Patine Initiative](https://github.com/patin
 
 <!-- Keep the next paragraph if AI wrote any of the code; otherwise delete it. -->
 
-Parts of the code were written with AI models. The original's source was not given to them, but they may have seen it during training.
+Parts of the code were written with AI models. The original's source was not given to the sessions that wrote the code, but the models may have seen it during training.
 
 ## License
 
