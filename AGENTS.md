@@ -1,6 +1,8 @@
 # Patine Initiative
 
-Clean-room, memory-safe reimplementations of system software, free of attribution requirements. In this file, "the original" is the software being reimplemented.
+System software that is open, free, memory-safe and independent: clean-room reimplementations of existing software, and original projects. In this file, "the original" is the software being reimplemented.
+
+**Original projects** reimplement nothing, so the rules about the original don't apply to them: "Clean room", "Compatibility" and the credit to its authors. Everything else does. They exist only where nothing available is open, free, memory-safe and independent at once, and the README says what is missing.
 
 General conventions (code, commits, names, tests, pull requests) are in [felipe-coletti/conventions](https://github.com/felipe-coletti/conventions). Read its `AGENTS.md` first. This file covers only what is specific to Patine; where the two disagree, this one wins.
 
@@ -56,8 +58,8 @@ General conventions (code, commits, names, tests, pull requests) are in [felipe-
 
 ## This project
 
-- **Original:** name, link and the version compared against
-- **Scope:** what is reimplemented, and what is left out on purpose
+- **Original:** name, link and the version compared against, or "none" for an original project
+- **Scope:** what is implemented, and what is left out on purpose
 - **Commands:** how to build, format, lint, test and compare with the original
 
 -->
