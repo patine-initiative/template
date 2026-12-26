@@ -55,6 +55,10 @@ The observable behavior of {{original}} is the specification. The tests run both
 
 It is an independent project of the [Patine Initiative](https://github.com/patine-initiative), written without consulting the original's implementation, and is neither affiliated with nor endorsed by its maintainers.
 
+<!-- Keep the next paragraph if AI wrote any of the code; otherwise delete it. -->
+
+Parts of the code were written with AI models. The original's source was not given to them, but they may have seen it during training.
+
 ## License
 
 [0BSD](LICENSE): use, copy, modify and distribute it for any purpose, with no attribution required. It comes with no warranty and no commitment to maintenance; forks are welcome.

@@ -10,8 +10,9 @@ General conventions (code, commits, names, tests, pull requests) are in [felipe-
 - **Allowed sources:** manuals, standards, published documentation, file format specifications, and the behavior observed by running the original.
 - **Never read the original's headers while implementing.** They are source code too. The interface comes from the published documentation or, where that is not enough, from an interface specification.
 - **Interface specification:** written by a person or session that does not implement the project. It may consult the public headers, never the implementation, and records only the facts compatibility requires: names, signatures, constant values and memory layout. It copies no comments, macros, inline code or ordering. It is committed to the repository before the code that depends on it.
-- **Never reproduce the original from memory.** If a piece of code is recognized as the original's, discard it and work again from the documented behavior.
+- **Never reproduce the original from memory.** A model may have seen it during training, so never claim otherwise: say only that it was not consulted. If a piece of code is recognized as the original's, discard it and work again from the documented behavior.
 - **On exposure, stop.** If the implementation or a header shows up in a search result, a file or the conversation, say so and don't write the part it covers. That part goes to a session that has not seen it.
+- **Similarity review:** before the first release, a person or session that does not implement the project compares it with the original. It is the only one allowed to read the implementation, and it reports only which parts of the project are too close, without quoting or describing the original.
 - **Record where behavior comes from:** when it is not obvious, a test or comment names the document or the observation behind it.
 
 **Why:** a translation inherits the license of what it translates. Only independent work can be released under 0BSD.
@@ -49,7 +50,7 @@ General conventions (code, commits, names, tests, pull requests) are in [felipe-
 
 - The build, formatter, linter and tests pass, run with the real tools.
 - The comparison with the original passes, or the differences are documented.
-- The report says what was not checked, and whether any of the original's source, headers included, was seen.
+- The report says what was not checked, and whether any of the original's source, headers included, was seen in the session. It names the model used.
 
 <!-- Specific to this repository: fill in when creating a project from the template, then remove this comment.
 
