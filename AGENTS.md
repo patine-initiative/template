@@ -35,7 +35,8 @@ General conventions (code, commits, names, tests, pull requests) are in [felipe-
 
 - The original's observable behavior is the specification: output, exit codes, error cases and, for a library, the ABI.
 - Verify it by running both on the same input and comparing the results. The original is fetched at a pinned version when the tests run, and stays out of the repository.
-- The original's own tests may be run the same way, as a black box. They are never copied or adapted.
+- Fetch it as a prebuilt binary, without its source or headers, and never disassemble or decompile it. If there is no usable binary, build it only in CI, with logs and artifacts that expose none of its source.
+- The original's own tests may be run as a black box, only in CI, reporting nothing but which ones pass or fail. They are never read while implementing, copied or adapted.
 - Memory corruption, crashes and undefined behavior in the original are not reproduced.
 - Every deliberate difference and unsupported feature is documented in the README and, where possible, covered by a test.
 

@@ -61,7 +61,7 @@ It is an independent project of the [Patine Initiative](https://github.com/patin
 
 <!-- Keep the next paragraph if AI wrote any of the code; otherwise delete it. -->
 
-Parts of the code were written with AI models. The original's source was not given to them, but they may have seen it during training.
+Parts of the code were written with AI models. The original's source was not given to the sessions that wrote the code, but the models may have seen it during training.
 
 ## License
 
