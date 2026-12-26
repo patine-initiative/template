@@ -2,7 +2,14 @@
 
 A clean-room, memory-safe reimplementation of [{{original}}]({{original-url}}), {{what the original does, in one sentence}}.
 
-<!-- Replace every {{placeholder}}, delete the sections that don't apply, and remove these comments. -->
+<!--
+Setting up a repository created from this template:
+
+1. Protect the main branch, with the GitHub CLI, from inside the clone:
+   gh api --method POST 'repos/{owner}/{repo}/rulesets' --input .github/rulesets/main.json
+2. On a new branch, replace every {{placeholder}}, delete the sections that don't apply, fill in the end of AGENTS.md, and remove these comments.
+3. Open a pull request. It can only be merged once nothing is left to fill in.
+-->
 
 ## Why
 
